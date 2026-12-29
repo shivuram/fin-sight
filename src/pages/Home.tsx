@@ -46,6 +46,11 @@ const Home = () => {
               Shopping Cart Management
             </NavLink>
           </li>
+          <li>
+            <NavLink to="/multi-step-form-validation">
+              Multi Step Form with validation
+            </NavLink>
+          </li>
         </ul>
       </nav>
     </div>

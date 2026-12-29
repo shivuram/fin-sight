@@ -171,7 +171,7 @@ const ShoppingCartManagement = () => {
                 <strong>{product.product}</strong>
                 <span>{product.category}</span>
               </div>
-              <p>${product.price}</p>
+              <p>₹{product.price}</p>
               <p className="catalogue-stock">
                 Available Stock: <strong>{availableStock}</strong>
               </p>

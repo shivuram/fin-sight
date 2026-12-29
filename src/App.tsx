@@ -15,6 +15,7 @@ import Practicing from "./pages/Practicing/Practicing";
 import DynamicEmployeeRegistration from "./pages/Forms/Dynamic-Employee-Registration";
 import EmployeeDirectory from "./pages/Employee Directory Management/Employee-Directory";
 import ShoppingCartManagement from "./pages/Shopping Cart Management/Shopping-Cart-Management";
+import MultiStepFormValidation from "./pages/Multi-Step-Form/Multi-step-Registration-Form-With-Validation";
 
 function App() {
   return (
@@ -47,6 +48,10 @@ function App() {
           <Route
             path="/shopping-cart-management"
             element={<ShoppingCartManagement />}
+          />
+          <Route
+            path="/multi-step-form-validation"
+            element={<MultiStepFormValidation />}
           />
         </Routes>
       </BrowserRouter>
