@@ -51,6 +51,11 @@ const Home = () => {
               Multi Step Form with validation
             </NavLink>
           </li>
+          <li>
+            <NavLink to="/task-management-dashboard">
+              Task management dashboard
+            </NavLink>
+          </li>
         </ul>
       </nav>
     </div>

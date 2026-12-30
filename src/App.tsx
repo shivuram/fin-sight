@@ -16,6 +16,7 @@ import DynamicEmployeeRegistration from "./pages/Forms/Dynamic-Employee-Registra
 import EmployeeDirectory from "./pages/Employee Directory Management/Employee-Directory";
 import ShoppingCartManagement from "./pages/Shopping Cart Management/Shopping-Cart-Management";
 import MultiStepFormValidation from "./pages/Multi-Step-Form/Multi-step-Registration-Form-With-Validation";
+import TaskManagementLayout from "./pages/Task Management Dashboard/TaskManagementLayout";
 
 function App() {
   return (
@@ -52,6 +53,10 @@ function App() {
           <Route
             path="/multi-step-form-validation"
             element={<MultiStepFormValidation />}
+          />
+          <Route
+            path="/task-management-dashboard"
+            element={<TaskManagementLayout />}
           />
         </Routes>
       </BrowserRouter>
