@@ -8,6 +8,15 @@ import { TaskManagementContext } from "../../contexts/TaskManagementContext";
 const TaskManagementDashboard = () => {
   const { state, dispatch } = useContext(TaskManagementContext);
 
+  console.log("state", state);
+
+  const deleteTask = (id) => {
+    dispatch({
+      type: "DELETE_TASK",
+      payload: { id: id },
+    });
+  };
+
   return (
     <div className="task-dashboard">
       <h2>Task Management Dashboard</h2>
@@ -16,7 +25,7 @@ const TaskManagementDashboard = () => {
         <aside className="task-sidebar">
           <TaskForm />
           <TaskFilters />
-          <TaskSummary />
+          <TaskSummary task={state} />
         </aside>
 
         <main className="task-list">
@@ -48,7 +57,12 @@ const TaskManagementDashboard = () => {
 
                 <div className="task-buttons">
                   <button className="task-edit-button">Edit</button>
-                  <button className="task-delete-button">Delete</button>
+                  <button
+                    className="task-delete-button"
+                    onClick={() => deleteTask(task.id)}
+                  >
+                    Delete
+                  </button>
                 </div>
               </div>
             </div>

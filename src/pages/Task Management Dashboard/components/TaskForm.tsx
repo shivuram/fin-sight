@@ -19,7 +19,7 @@ const TaskForm = () => {
       <label htmlFor="task-status">Status</label>
       <select id="task-status">
         <option value="pending">Pending</option>
-        <option value="progress">In Progress</option>
+        <option value="in-progress">In Progress</option>
         <option value="completed">Completed</option>
       </select>
 

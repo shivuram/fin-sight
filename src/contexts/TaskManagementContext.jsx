@@ -8,54 +8,54 @@ const initialState = [
     title: "Complete React preparation",
     description: "Practise reducer concepts",
     priority: "High",
-    status: "Pending",
+    status: "pending",
   },
   {
     id: 2,
     title: "Complete Javascript preparation",
     description: "Practise objects and arrays",
     priority: "Medium",
-    status: "Pending",
+    status: "pending",
   },
   {
     id: 3,
     title: "Complete Typescript preparation",
     description: "react event types",
     priority: "High",
-    status: "Pending",
+    status: "pending",
   },
   {
     id: 4,
     title: "Go to Gym",
     description: "Leg workout",
     priority: "Low",
-    status: "Pending",
+    status: "pending",
   },
   {
     id: 5,
     title: "Go to Temple",
     description: "Pooja in Temple",
     priority: "Low",
-    status: "Pending",
+    status: "pending",
   },
 ];
 
 const taskReducer = (state, action) => {
   switch (action.type) {
-    case "ADD_TASK":
-      return {
-        ...state,
-        tasks: [...state.tasks, action.payload],
-      };
-    case "REMOVE_TASK":
-      return {
-        ...state,
-        tasks: state.tasks.filter((item) => {
-          return item.id !== action.payload.id;
-        }),
-      };
-    case "CLEAR_CART":
-      return initialState;
+    // case "ADD_TASK":
+    //   return {
+    //     ...state,
+    //     tasks: [...state.tasks, action.payload],
+    //   };
+    case "DELETE_TASK":
+      const filteredTasks = state.filter((item) => {
+        if (item.id !== action.payload.id) {
+          return item;
+        }
+      });
+      return filteredTasks;
+    // case "CLEAR_CART":
+    //   return initialState;
     default:
       return state;
   }
